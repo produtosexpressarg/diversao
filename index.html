@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Joker's Jewels</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/reset/reset.css">
+    <link rel="stylesheet" href="styles/reset/reset-button.css">
+    <link rel="stylesheet" href="styles/utils/utils-invert.css">
+    <link rel="stylesheet" href="styles/vars/vars-video-element.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/casino-logo.css">
+    <link rel="stylesheet" href="styles/video-element.css">
+    <link rel="stylesheet" href="styles/win.css">
+    <link rel="stylesheet" href="styles/border.css">
+    <link rel="stylesheet" href="styles/banner.css">
+    <link rel="stylesheet" href="styles/spin-button.css">
+    <link rel="stylesheet" href="styles/warning.css">
+</head>
+<body>
+<div class="casino-logo-container">
+    <img src="images/casino-logo/casino-logo.png"
+         srcset="images/casino-logo/casino-logo.png 1x,
+         images/casino-logo/casino-logo@2x.png 2x,
+         images/casino-logo/casino-logo@3x.png 3x"
+         alt="Crown Coins Casino"
+    />
+</div>
+<div class="top-ui video-element">
+    <div class="container">
+        <video id="pay-table" class="video" autoplay loop muted></video>
+        <video id="win"></video>
+        <div class="border outer x">
+            <img src="images/border/border-vertical.png" class="body" alt="" />
+            <img src="images/border/border-vertical.png" class="body" alt="" />
+        </div>
+    </div>
+</div>
+<div class="banner">
+    <div class="content">
+        <div class="flags"></div>
+        <div class="confetti"></div>
+        <div class="confetti invert-x"></div>
+        <img src="images/banner/game-logo/banner-game-logo.png"
+             srcset="images/banner/game-logo/banner-game-logo.png 1x,
+             images/banner/game-logo/banner-game-logo@2x.png 2x,
+             images/banner/game-logo/banner-game-logo@3x.png 3x"
+             class="game-logo"
+             alt="Joker's Jewels"
+        />
+    </div>
+    <div class="border inner">
+        <div class="container vertical">
+            <img src="images/border/border-corner.png" class="corner" alt="" />
+            <img src="images/border/border-vertical.png" class="body" alt="" />
+            <img src="images/border/border-corner.png" class="corner invert-y" alt="" />
+        </div>
+        <div class="container horizontal">
+            <img src="images/border/border-horizontal.png" class="body" alt="" />
+            <img src="images/border/border-horizontal.png" class="body invert-y" alt="" />
+        </div>
+        <div class="container vertical">
+            <img src="images/border/border-corner.png" class="corner invert-x" alt="" />
+            <img src="images/border/border-vertical.png" class="body invert-x" alt="" />
+            <img src="images/border/border-corner.png" class="corner invert" alt="" />
+        </div>
+    </div>
+</div>
+<div class="slots video-element">
+    <div class="container">
+        <video id="slots" class="video"></video>
+        <div class="border outer x">
+            <img src="images/border/border-vertical.png" class="body" alt="" />
+            <img src="images/border/border-vertical.png" class="body" alt="" />
+        </div>
+    </div>
+</div>
+<button id="spin-button" class="pulsing">spin to win</button>
+<div class="warning">
+    <span class="ad">no purchase necessary</span>
+    <br>Void where prohibited by law. See T&Cs. +18
+</div>
+
+<script type="text/javascript" src="services/mraid.js"></script>
+<script type="module" src="index.js"></script>
+</body>
+</html>
